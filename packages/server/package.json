@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@bships/core": "workspace:*",
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@bships/stats": "workspace:*",
